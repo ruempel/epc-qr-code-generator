@@ -1,0 +1,28 @@
+{
+  "name": "epc-qr-code-generator",
+  "version": "1.0.0",
+  "description": "Command-line generator for EPC QR codes (SEPA Credit Transfer / GiroCode, EPC069-12)",
+  "type": "module",
+  "bin": {
+    "epc-qr": "./bin/cli.js"
+  },
+  "scripts": {
+    "start": "node bin/cli.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "epc",
+    "qr-code",
+    "sepa",
+    "girocode",
+    "epc069-12",
+    "cli"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "qrcode": "^1.5.4"
+  }
+}
